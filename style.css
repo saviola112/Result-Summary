@@ -1,0 +1,218 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Body */
+body {
+  background-color: hsl(221, 100%, 96%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Card */
+.card {
+  display: flex;
+  background: white;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.1);
+  width: 600px;
+}
+
+/* Left Section */
+.result-section {
+  background: linear-gradient(hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+  color: white;
+  text-align: center;
+  padding: 40px;
+  width: 50%;
+  border-radius: 25px;
+}
+
+.result-section h2 {
+  font-size: 18px;
+  opacity: 0.8;
+}
+
+.circle {
+  background: linear-gradient(hsla(256, 72%, 46%, 1), hsla(241, 72%, 46%, 0));
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: 25px auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle h1 {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.circle h1 span {
+  display: block;
+  font-size: 14px;
+  opacity: 0.6; 
+  font-weight: 400;
+}
+
+.result-section h3 {
+  font-size: 24px;
+  font-weight: 600;
+  color: white;
+  margin-top: 10px;
+}
+
+.description {
+  font-size: 16px;
+  color: white;
+  opacity: 0.5;
+  margin-top: 15px;
+  line-height: 1.5;
+}
+
+/* Right Section */
+.summary-section {
+  width: 50%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.summary-section h2 {
+  font-size: 18px;
+  color: hsl(224, 30%, 27%);
+}
+
+/* Summary Items */
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.summary-item span {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+
+.reaction {
+  background-color: hsla(0, 100%, 67%, 0.1);
+  color: hsl(0, 100%, 67%);
+}
+
+.memory {
+  background-color: hsla(39, 100%, 56%, 0.1);
+  color: hsl(39, 100%, 56%);
+}
+
+.verbal {
+  background-color: hsla(166, 100%, 37%, 0.1);
+  color: hsl(166, 100%, 37%);
+}
+
+.visual {
+  background-color: hsla(234, 85%, 45%, 0.1);
+  color: hsl(234, 85%, 45%);
+}
+
+/* Button */
+.continue-btn {
+  background: linear-gradient(hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 15px;
+  transition: background 0.3s;
+  pointer-events: none;
+  cursor: default;
+}
+
+.continue-btn:hover {
+  background: hsl(224, 30%, 27%);
+}
+ .score {
+  font-size: 14px;
+  color: hsl(224, 30%, 27%);
+}
+
+.score b {
+  font-weight: 700;  /* bold for main number */
+  color: hsl(224, 30%, 27%); /* dark and visible */
+}
+
+.score span {
+  opacity: 0.6;      /* lighter / less bright for /100 */
+  font-weight: 400;
+}
+
+@media (max-width: 600px) {
+  .card {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 340px;
+    border-radius: 20px;
+    margin-top: 0;
+    margin-bottom: 0;
+    border-radius: 0;
+    overflow: hidden;
+  }
+.result-section {
+  width: 100%;
+  border-radius: 0 0 25px 25px;
+  padding: 30px 25px;
+}
+.result-section h2 {
+  font-size: 16px;
+}
+
+.circle h1 {
+  font-size: 50px;
+}
+
+.result-section h3 {
+  font-size: 27px;
+}
+
+.description {
+  font-size: 17px;
+}
+
+.summary-section {
+  width: 100%;
+  padding: 30px 25px;
+  gap: 19px;
+}
+
+.summary-section h2 {
+  font-size: 19px;
+}
+
+.summary-item {
+  padding: 19px;
+  font-size: 17px;
+}
+
+.continue-btn {
+font-size: 25px;
+padding: 14px;
+}
+
+}
